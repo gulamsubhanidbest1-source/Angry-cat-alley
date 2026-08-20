@@ -1,0 +1,6 @@
+{
+  "name": "Angry Alley Cat - Rat Hunt",
+  "description": "Swipe, slash, and pounce as a fierce alley cat hunting cunning rats across grimy alleyways with combos, fury rage mode, realistic physics, and Google Drive cloud saves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
